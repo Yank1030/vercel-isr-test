@@ -1,0 +1,8 @@
+{
+  "title": "ISR テスト",
+  "description": "Vercel ISR + 多言語対応の検証ページです",
+  "currentTime": "生成時刻",
+  "locale": "現在の言語",
+  "revalidateNote": "このページは60秒ごとに再生成されます（ISR）",
+  "switchLocale": "English"
+}

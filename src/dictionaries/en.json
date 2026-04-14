@@ -1,0 +1,8 @@
+{
+  "title": "ISR Test",
+  "description": "Verification page for Vercel ISR + i18n",
+  "currentTime": "Generated at",
+  "locale": "Current locale",
+  "revalidateNote": "This page is regenerated every 60 seconds (ISR)",
+  "switchLocale": "日本語"
+}
